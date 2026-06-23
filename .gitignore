@@ -1,0 +1,6 @@
+# 只上传 src/ 源码 和 README.md
+*
+!.gitignore
+!README.md
+!src/
+!src/**
